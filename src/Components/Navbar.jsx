@@ -13,7 +13,7 @@ const Navbar = () => {
       </div>
       <div className="book">
         Book now
-        <ImArrowUpRight2 size={16}/>
+        <ImArrowUpRight2 className="icon" size={16}/>
       </div>
     </div>
   );

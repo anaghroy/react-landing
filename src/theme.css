@@ -15,3 +15,41 @@
   font-family: bold;
   src: url(./assets/Fonts/Poppins-Bold.ttf);
 }
+
+:root{
+  /* Colors */
+  --black: #000;
+  --white: #fff;
+  --dark-blue: #0d1a2d;
+  --gold: #ba9a3c;
+  --yellow: #e6b00d;
+  --light-bg: #f6f8fc;
+  --border-gray: #c5c1c1;
+  --border-gray-light: #c5c1c1b4;
+  --text-muted: #7b8a9d;
+  --text-light: #c1c3c5;
+  --text-dark: #0f1c2e;
+
+  /* Radius */
+  --radius-sm: 20px;
+  --radius-md: 30px;
+  --radius-full: 50px;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 3rem;
+
+  /* Blur */
+  --glass-bg: rgba(84, 84, 84, 0.375);
+  --glass-blur: blur(15px);
+
+  /* Gradients */
+  --glass-gradient: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.816),
+    rgba(193, 174, 174, 0.375)
+  );
+}
+

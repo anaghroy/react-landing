@@ -14,7 +14,7 @@ const Section = () => {
           <p>All In One Place.</p>
           <div className="content-2">
             <p>
-              Join the ultimate tennis experience —— where passion meets
+              Join the ultimate tennis experience — where passion meets
               performance.
               <br /> and every swing bring you closer to victory.
             </p>
