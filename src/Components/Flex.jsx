@@ -36,41 +36,41 @@ const Flex = () => {
         <div className="bottom-1">
           <span>Beginner</span>
           <div className="icons">
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
           </div>
           <p>55</p>
         </div>
         <div className="bottom-1">
           <span>Intermediate</span>
-          <div className="icons">
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
+          <div className="icons" id="circle-2">
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
           </div>
           <p>40</p>
         </div>
         <div className="bottom-1">
           <span>Advanced</span>
-          <div className="icons">
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
-            <FaCircle color="#2EB3FF" size={20} />
+          <div className="icons" id="circle-3">
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
+            <FaCircle color="#2EB3FF" size={15} />
           </div>
           <p>35</p>
         </div>
       </div>
     </div>
-      
   );
 };
 
