@@ -137,3 +137,25 @@ body {
     }
   }
 }
+.main-bottom {
+  display: flex;
+  // align-items: center;
+  justify-content: space-between;
+  padding: 1rem 6rem;
+  .content-left {
+    width: fit-content;
+
+    p {
+      font-size: 1.5rem;
+      border-radius: 50px;
+      border: 0.1rem solid #c5c1c1;
+      padding: 0.5rem 0.5rem;
+    }
+  }
+  .content-right{
+    p{
+      font-size: 1.5rem;
+      text-align: left;
+    }
+  }
+}

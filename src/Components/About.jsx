@@ -3,7 +3,7 @@ import React from "react";
 const About = () => {
   return (
     <div className="main-bottom">
-      <div className="content-left">About Horizon</div>
+      <div className="content-left"><p>About Horizon</p></div>
       <div className="content-right">
         <p>
           At Horizon, we don't just play tennis —— we live it. Since 2021,

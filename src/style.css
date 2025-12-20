@@ -138,4 +138,24 @@ body {
 .bottom-image .right p {
   font-size: 1rem;
   text-align: left;
+}
+
+.main-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 6rem;
+}
+.main-bottom .content-left {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+.main-bottom .content-left p {
+  font-size: 1.5rem;
+  border-radius: 50px;
+  border: 0.1rem solid #c5c1c1;
+  padding: 0.5rem 0.5rem;
+}
+.main-bottom .content-right p {
+  font-size: 1.5rem;
+  text-align: left;
 }/*# sourceMappingURL=style.css.map */
