@@ -5,7 +5,7 @@ import Navbar from "./Components/Navbar";
 import Section from "./Components/Section";
 import About from "./Components/About";
 import Flex from "./Components/Flex";
-import Count from "./Components/count";
+import Count from "./Components/Count";
 import Service from "./Components/Service";
 const App = () => {
   return (
