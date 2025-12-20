@@ -48,8 +48,8 @@
   /* Gradients */
   --glass-gradient: linear-gradient(
     to right,
-    rgba(255, 255, 255, 0.816),
-    rgba(193, 174, 174, 0.375)
+    rgba(199, 196, 196, 0.668),
+    rgba(84, 74, 74, 0.375)
   );
 }
 
