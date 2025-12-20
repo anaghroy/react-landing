@@ -1,0 +1,20 @@
+@font-face {
+    font-family: inter-regular;
+    src: url(./assets/Fonts/Inter-Regular.otf);
+}
+@font-face {
+    font-family: inter-lightItalic;
+    src: url(./assets/Fonts/Inter-LightItalic-BETA.otf);
+}
+@font-face {
+    font-family: inter-medium;
+    src: url(./assets/Fonts/Inter-Medium.otf);
+}
+@font-face {
+    font-family: inter-bold;
+    src: url(./assets/Fonts/Inter-Bold.otf);
+}
+@font-face {
+    font-family: inter-SemiBold;
+    src: url(./assets/Fonts/Inter-SemiBold.otf);
+}
