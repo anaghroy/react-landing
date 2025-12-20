@@ -6,6 +6,7 @@ import Section from "./Components/Section";
 import About from "./Components/About";
 import Flex from "./Components/Flex";
 import Count from "./Components/count";
+import Service from "./Components/Service";
 const App = () => {
   return (
     <div>
@@ -14,6 +15,7 @@ const App = () => {
       <About />
       <Flex />
       <Count />
+      <Service/>
     </div>
   );
 };

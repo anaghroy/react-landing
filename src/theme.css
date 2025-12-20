@@ -1,20 +1,17 @@
 @font-face {
-    font-family: inter-regular;
-    src: url(./assets/Fonts/Inter-Regular.otf);
+  font-family: regular;
+  src: url(./assets/Fonts/Poppins-Regular.ttf);
 }
 @font-face {
-    font-family: inter-lightItalic;
-    src: url(./assets/Fonts/Inter-LightItalic-BETA.otf);
+  font-family: medium;
+  src: url(./assets/Fonts/Poppins-Medium.ttf);
+}
+
+@font-face {
+  font-family: semiBold;
+  src: url(./assets/Fonts/Poppins-SemiBold.ttf);
 }
 @font-face {
-    font-family: inter-medium;
-    src: url(./assets/Fonts/Inter-Medium.otf);
-}
-@font-face {
-    font-family: inter-bold;
-    src: url(./assets/Fonts/Inter-Bold.otf);
-}
-@font-face {
-    font-family: inter-SemiBold;
-    src: url(./assets/Fonts/Inter-SemiBold.otf);
+  font-family: bold;
+  src: url(./assets/Fonts/Poppins-Bold.ttf);
 }

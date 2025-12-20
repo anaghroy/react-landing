@@ -2,13 +2,19 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: inter-regular, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-family: regular, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
 }
 
 html,
 body {
   height: 100%;
   width: 100%;
+}
+
+body {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
 }
 
 .navbar {
@@ -18,7 +24,7 @@ body {
   padding: 2rem 2rem;
 }
 .navbar h2 {
-  font-family: inter-medium;
+  font-family: medium;
 }
 .navbar .nav-center {
   display: flex;
@@ -27,7 +33,7 @@ body {
 .navbar .nav-center a {
   color: #000;
   text-decoration: none;
-  font-family: inter-regular;
+  font-family: regular;
 }
 .navbar .nav-center .about {
   border-radius: 50px;
@@ -105,7 +111,7 @@ body {
   position: absolute;
   gap: 1rem;
   left: -10%;
-  margin: 15rem 1rem;
+  margin: 10rem 1rem;
 }
 .bottom-image .left p {
   font-size: 1rem;
@@ -132,7 +138,7 @@ body {
   display: flex;
   position: absolute;
   gap: 1rem;
-  margin: 15rem 0rem;
+  margin: 10rem 0rem;
   right: -10%;
   width: -moz-fit-content;
   width: fit-content;
@@ -202,7 +208,7 @@ body {
   margin: 0.2rem 0.1rem;
 }
 .main-content-part-2 .second-part {
-  width: 25%;
+  width: 28%;
   position: relative;
 }
 .main-content-part-2 .second-part img {
@@ -347,4 +353,168 @@ body {
 .count .second p {
   color: #7b8a9d;
   font-size: 1.1rem;
+}
+
+.service-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 1rem;
+  padding: 2rem 6rem;
+  width: 100%;
+}
+.service-content .first-service {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 30%;
+}
+.service-content .first-service .btn {
+  border-radius: 50px;
+  border: 0.1rem solid #c5c1c1;
+  width: -moz-fit-content;
+  width: fit-content;
+  padding: 0.1rem 1rem;
+}
+.service-content .first-service .btn p {
+  font-size: 1.5rem;
+}
+.service-content .first-service p {
+  font-size: 1.8rem;
+}
+.service-content .first-service .book {
+  display: flex;
+  gap: 0.5rem;
+  border-radius: 50px;
+  padding: 0.8rem 1rem;
+  width: -moz-fit-content;
+  width: fit-content;
+  background-color: #0d1a2d;
+  color: #fff;
+  margin-top: 2rem;
+}
+.service-content .second-service {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 30%;
+  position: relative;
+}
+.service-content .second-service img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  border-radius: 30px;
+}
+.service-content .second-service .center {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  width: -moz-fit-content;
+  width: fit-content;
+  height: 80%;
+  top: 10%;
+  left: 5%;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+}
+.service-content .second-service .center .private p {
+  background: linear-gradient(to right, rgba(255, 255, 255, 0.816), rgba(193, 174, 174, 0.375));
+  color: #fff;
+  border-radius: 50px;
+  width: -moz-fit-content;
+  width: fit-content;
+  padding: 0.5rem 1rem;
+}
+.service-content .second-service .bottom {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+}
+.service-content .second-service .bottom .para-bottom {
+  font-size: 1.2rem;
+  color: #fff;
+}
+.service-content .second-service .bottom .circle {
+  border-radius: 50px;
+  width: 10%;
+  height: 50%;
+  background-color: #010101;
+  padding: 2rem 2rem;
+  margin: 0rem 1rem;
+  position: relative;
+}
+.service-content .second-service .bottom .circle .arrow {
+  position: absolute;
+  top: 25%;
+  right: 25%;
+}
+.service-content .thrid-service {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 30%;
+  position: relative;
+}
+.service-content .thrid-service .image img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  border-radius: 30px;
+  position: relative;
+}
+.service-content .thrid-service .image .center {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  height: 50%;
+  position: absolute;
+  top: 10%;
+  padding: 0rem 1rem;
+}
+.service-content .thrid-service .image .center .private p {
+  background: linear-gradient(to right, rgba(255, 255, 255, 0.816), rgba(193, 174, 174, 0.375));
+  color: #fff;
+  border-radius: 50px;
+  width: -moz-fit-content;
+  width: fit-content;
+  padding: 0.5rem 1rem;
+}
+.service-content .thrid-service .image .center p {
+  font-size: 1.5rem;
+  color: #fff;
+}
+.service-content .thrid-service p {
+  font-size: 1.2rem;
+}
+.service-content .thrid-service .down {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+.service-content .thrid-service .down .left {
+  width: 10%;
+  background-color: #fff;
+  border: 0.1rem solid rgba(197, 193, 193, 0.7058823529);
+  border-radius: 50% 0;
+}
+.service-content .thrid-service .down .left .left-arrow {
+  margin: 0.1rem 0.5rem;
+}
+.service-content .thrid-service .down .right {
+  width: 10%;
+  background-color: #fff;
+  border: 0.1rem solid rgba(197, 193, 193, 0.7058823529);
+  border-radius: 0% 50%;
+}
+.service-content .thrid-service .down .right .right-arrow {
+  margin: 0.1rem 0.5rem;
 }/*# sourceMappingURL=style.css.map */
